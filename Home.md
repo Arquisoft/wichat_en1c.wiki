@@ -4,7 +4,7 @@
 [![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=Arquisoft_wichat_en1c&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=Arquisoft_wichat_en1c)
 [![Coverage](https://sonarcloud.io/api/project_badges/measure?project=Arquisoft_wichat_en1c&metric=coverage)](https://sonarcloud.io/summary/new_code?id=Arquisoft_wichat_en1c)
 
-Welcome to the Wiki of the project **wichat_en1c**!
+Welcome to the Wiki of the project **wichat_en1c**! Please check the sidebar for the Meeting Minutes and other information.
 
 ## Useful links
 - [Course webpage](https://arquisoft.github.io/course2425.html)
