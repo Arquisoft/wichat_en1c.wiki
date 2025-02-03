@@ -14,10 +14,12 @@ The minutes for the meetings held during development will be posted here.
 Does not apply.
 
 ### Summary
-During this meeting, participants agreed to review the application requirements and conduct different research throughout the week. The goal is to have a clearer understanding of the project by the next meeting, enabling informed decision-making.
+During this meeting, we agreed to review the application requirements and conduct different research throughout the week. The goal is to have a clearer understanding of the project by the next meeting, so we can start decision-making.
 
 ### New tasks
-The following tasks were defined during the meeting. Each task includes detailed information, such as objectives and timelines, accessible through the linked issues:
+The following tasks were defined during the meeting. Each task includes detailed information such as objectives and sub-tasks, these are accessible through the linked issues:
+> [!IMPORTANT]
+> All except the last have been scheduled to be done before next week.
 
 * [Study the requirements of the application](https://github.com/Arquisoft/wichat_en1c/issues/3)
 * [Create the GitHub Project](https://github.com/Arquisoft/wichat_en1c/issues/11)
