@@ -32,3 +32,51 @@ The following tasks were defined during the meeting. Each task includes detailed
 * [Research about WikiData](https://github.com/Arquisoft/wichat_en1c/issues/6)
 * [Research about LLMs](https://github.com/Arquisoft/wichat_en1c/issues/5)
 * [Research about PR strategies](https://github.com/Arquisoft/wichat_en1c/issues/4)
+
+## 2nd - 10/2/2025
+
+### Participants
+- [x] [Héctor Triguero del Río](mailto:UO288992@uniovi.es)
+- [x] [Fernando Cachon Alonso](mailto:UO295255@uniovi.es)
+- [x] [Daniel Fernández Cabrero](mailto:UO288499@uniovi.es)
+- [x] [Umut Dolangac](mailto:UO311846@uniovi.es)
+- [x] [Diego Martínez Chamorro](mailto:UO294054@uniovi.es)
+
+### Minutes writer
+[Héctor Triguero del Río](mailto:UO288992@uniovi.es)
+
+### Last week review
+We reviewed the work done for the following tasks and we obtained several conclusions.
+* [Study the requirements of the application](https://github.com/Arquisoft/wichat_en1c/issues/3): The requirements were discussed and several doubts that have to be asked to the teacher arised, for example the amount of hints or the generation of questions.
+* [Create the GitHub Project](https://github.com/Arquisoft/wichat_en1c/issues/11): The project was created successfully.
+* [Research about DBMS alternatives](https://github.com/Arquisoft/wichat_en1c/issues/9): We discussed relational and non-relational databases but we concluded we should analyze last year projects to take a decission.
+* [Research about candidate technologies](https://github.com/Arquisoft/wichat_en1c/issues/8): After considering pros and cons of different technologies, several where chosen (see Summary).
+* [Research about WikiData](https://github.com/Arquisoft/wichat_en1c/issues/6): Last year projects must be analyzed and another API must be researched.
+* [Research about LLMs](https://github.com/Arquisoft/wichat_en1c/issues/5): Gemini and Empathy AI were discussed and a demo of Gemini was executed and analyzed, analyze past projects can provide a better perspective.
+
+We closed the following tasks:
+* [Research about candidate technologies](https://github.com/Arquisoft/wichat_en1c/issues/8)
+* [Create the GitHub Project](https://github.com/Arquisoft/wichat_en1c/issues/11)
+* [Research about LLMs](https://github.com/Arquisoft/wichat_en1c/issues/5)
+
+We decided to continue working in these tasks:
+* [Research about DBMS alternatives](https://github.com/Arquisoft/wichat_en1c/issues/9)
+* [Research about WikiData](https://github.com/Arquisoft/wichat_en1c/issues/6)
+* [Research about PR strategies](https://github.com/Arquisoft/wichat_en1c/issues/4)
+* [Look into other projects from past years](https://github.com/Arquisoft/wichat_en1c/issues/7)
+
+### Summary
+During this meeting, we reviewed the work done by each member and we took several decisions:
+- Use **React** as frontend technology.
+- Use **Node.js** as backend technology.
+- Use **Docker** as DevOps technology. 
+
+Also, we assigned to each member the different projects from last year to analyze in order
+to take decisions about DBMSs or the WikiData API, understandig how the project can be done. 
+
+### New tasks
+The following task was defined during the meeting: 
+> [!IMPORTANT]
+> It has been scheduled to be done before next week.
+
+* [Remove 'users/package-lock.json'](https://github.com/Arquisoft/wichat_en1c/issues/16)
