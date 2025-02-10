@@ -10,6 +10,9 @@ The minutes for the meetings held during development will be posted here.
 - [x] [Umut Dolangac](mailto:UO311846@uniovi.es)
 - [x] [Diego Martínez Chamorro](mailto:UO294054@uniovi.es)
 
+### Minutes writer
+[Diego Martínez Chamorro](mailto:UO294054@uniovi.es)
+
 ### Last week review
 Does not apply.
 
