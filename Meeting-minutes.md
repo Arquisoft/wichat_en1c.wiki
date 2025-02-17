@@ -109,6 +109,7 @@ We decided to continue working in these tasks:
 During this meeting, we reviewed the work done by each member and we took several decisions:
 - The selected projects from past years was [WIQ_ES3B] as a reference and code source for at least the UI.
 - The documentation sections where divided among the team members
+- We asked the client about the constraints related with the questions generation and the LLM
 
 
 ### New tasks
