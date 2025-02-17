@@ -107,11 +107,12 @@ We decided to continue working in these tasks:
 
 ### Summary
 During this meeting, we reviewed the work done by each member and we took several decisions:
-- The selected projects from past years was []
+- The selected projects from past years was [WIQ_ES3B] as a reference and code source for at least the UI.
+- The documentation sections where divided among the team members
 
 
 ### New tasks
 The following task was defined during the meeting: 
-* [TO DO](https://github.com/Arquisoft/wichat_en1c/issues)
+* [Documentation division](https://github.com/Arquisoft/wichat_en1c/issues)
 > [!IMPORTANT]
-> It has been scheduled to be done before next week.
+> It has been scheduled to be done before next week. (Documentation v1)
