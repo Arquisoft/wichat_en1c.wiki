@@ -95,7 +95,7 @@ The following task was defined during the meeting:
 
 ### Last week review
 We reviewed the work done for the following tasks and we obtained several conclusions.
-* [Study the past years projects](https://github.com/Arquisoft/wichat_en1c/issues/7): The last years proyects were discussed and compared together, in order to discuss its documentations and plan to refine them.
+* [Study the past years projects](https://github.com/Arquisoft/wichat_en1c/issues/7): The last years proyects were discussed and compared together, in order to discuss its documentations and plan to refine them. The project es_3b was taken as model for its well designed UI, performance and architecture, as it was similar to the ones that we decided as well.
 
 We closed the following tasks:
 * [Study the past years projects](https://github.com/Arquisoft/wichat_en1c/issues/7)
@@ -110,6 +110,7 @@ During this meeting, we reviewed the work done by each member and we took severa
 - The selected projects from past years was [WIQ_ES3B] as a reference and code source for at least the UI.
 - The documentation sections where divided among the team members
 - We asked the client about the constraints related with the questions generation and the LLM
+- One team member was instructed in the deployment of the application.
 
 
 ### New tasks
