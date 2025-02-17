@@ -95,20 +95,23 @@ The following task was defined during the meeting:
 
 ### Last week review
 We reviewed the work done for the following tasks and we obtained several conclusions.
-* [Study the past years proejcts](https://github.com/Arquisoft/wichat_en1c/issues/3): The last years proyects were discussed and compared together, in order to discuss its documentations and plan to refine them.
+* [Study the past years projects](https://github.com/Arquisoft/wichat_en1c/issues/7): The last years proyects were discussed and compared together, in order to discuss its documentations and plan to refine them.
 
 We closed the following tasks:
-* [Research about candidate technologies](https://github.com/Arquisoft/wichat_en1c/issues/8)
+* [Study the past years projects](https://github.com/Arquisoft/wichat_en1c/issues/7)
+
 
 We decided to continue working in these tasks:
-* [Research about DBMS alternatives](https://github.com/Arquisoft/wichat_en1c/issues/9)
+* 
+
 
 ### Summary
 During this meeting, we reviewed the work done by each member and we took several decisions:
-- .
+- The selected projects from past years was []
 
 
 ### New tasks
 The following task was defined during the meeting: 
+* [Research about typescript](https://github.com/Arquisoft/wichat_en1c/issues)
 > [!IMPORTANT]
 > It has been scheduled to be done before next week.
