@@ -95,7 +95,7 @@ The following task was defined during the meeting:
 
 ### Last week review
 We reviewed the work done for the following tasks and we obtained several conclusions.
-* [Study the requirements of the application](https://github.com/Arquisoft/wichat_en1c/issues/3): The requirements were discussed and several doubts that have to be asked to the teacher arised, for example the amount of hints or the generation of questions.
+* [Study the past years proejcts](https://github.com/Arquisoft/wichat_en1c/issues/3): The last years proyects were discussed and compared together, in order to discuss its documentations and plan to refine them.
 
 We closed the following tasks:
 * [Research about candidate technologies](https://github.com/Arquisoft/wichat_en1c/issues/8)
@@ -105,7 +105,7 @@ We decided to continue working in these tasks:
 
 ### Summary
 During this meeting, we reviewed the work done by each member and we took several decisions:
-- Use **React** as frontend technology. 
+- .
 
 
 ### New tasks
