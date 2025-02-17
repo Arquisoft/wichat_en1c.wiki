@@ -112,6 +112,6 @@ During this meeting, we reviewed the work done by each member and we took severa
 
 ### New tasks
 The following task was defined during the meeting: 
-* [Research about typescript](https://github.com/Arquisoft/wichat_en1c/issues)
+* [TO DO](https://github.com/Arquisoft/wichat_en1c/issues)
 > [!IMPORTANT]
 > It has been scheduled to be done before next week.
