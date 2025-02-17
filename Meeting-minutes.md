@@ -80,3 +80,35 @@ The following task was defined during the meeting:
 > It has been scheduled to be done before next week.
 
 * [Remove 'users/package-lock.json'](https://github.com/Arquisoft/wichat_en1c/issues/16)
+
+## 3nd - 17/2/2025
+
+### Participants
+- [x] [Héctor Triguero del Río](mailto:UO288992@uniovi.es)
+- [x] [Fernando Cachon Alonso](mailto:UO295255@uniovi.es)
+- [x] [Daniel Fernández Cabrero](mailto:UO288499@uniovi.es)
+- [x] [Umut Dolangac](mailto:UO311846@uniovi.es)
+- [x] [Diego Martínez Chamorro](mailto:UO294054@uniovi.es)
+
+### Minutes writer
+[Fernando Cachón Alonso](mailto:UO295255@uniovi.es)
+
+### Last week review
+We reviewed the work done for the following tasks and we obtained several conclusions.
+* [Study the requirements of the application](https://github.com/Arquisoft/wichat_en1c/issues/3): The requirements were discussed and several doubts that have to be asked to the teacher arised, for example the amount of hints or the generation of questions.
+
+We closed the following tasks:
+* [Research about candidate technologies](https://github.com/Arquisoft/wichat_en1c/issues/8)
+
+We decided to continue working in these tasks:
+* [Research about DBMS alternatives](https://github.com/Arquisoft/wichat_en1c/issues/9)
+
+### Summary
+During this meeting, we reviewed the work done by each member and we took several decisions:
+- Use **React** as frontend technology. 
+
+
+### New tasks
+The following task was defined during the meeting: 
+> [!IMPORTANT]
+> It has been scheduled to be done before next week.
