@@ -115,6 +115,6 @@ During this meeting, we reviewed the work done by each member and we took severa
 
 ### New tasks
 The following task was defined during the meeting: 
-* [Documentation division](https://github.com/Arquisoft/wichat_en1c/issues)
+* [Documentation division](https://github.com/Arquisoft/wichat_en1c/issues/19#issue-2857642574)
 > [!IMPORTANT]
 > It has been scheduled to be done before next week. (Documentation v1)
