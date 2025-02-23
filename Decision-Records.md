@@ -1,0 +1,156 @@
+# Decision records
+This page contains a record of the different decisions the team has made. The system followed is [ADR](https://adr.github.io/).
+
+## ADR-1. DBMS tech
+- [ ] ❓ Proposed
+- [x] 🟢 Accepted
+- [ ] 🔴 Rejected
+- [ ] 🌱 Superseded by <ADR>
+- [ ] 📛 Deprecated <reason>
+
+### Context
+The application needs to persist data and there are several comercial technologies that could be used. We should evaluate each of them and find the most appropriate one for our application.
+The research was performed in this [issue](https://github.com/Arquisoft/wichat_en1c/issues/9).
+
+### Decision
+We decided on using **MongoDB**.
+
+### Consequences
+
+- ✅ It's already built in the template.
+- ✅ Flexible schema.
+- ✅ Better performance.
+- ✅ Built-in support for JSON.
+- ✅ Trying out a new technology.
+- ❌ No SQL.
+- ❌ No ACID tx.
+- ❌ There are unexperienced team members in this tech.
+- ❌ No tables, fk, etc. We need to adapt.
+
+## ADR-2. Frontend tech
+- [ ] ❓ Proposed
+- [x] 🟢 Accepted
+- [ ] 🔴 Rejected
+- [ ] 🌱 Superseded by <ADR>
+- [ ] 📛 Deprecated <reason>
+
+### Context
+The application must have a web UI for the users to be able to use it. There are several frameworks in the industry which facilitate the development. We should evaluate each of them and find the most appropriate one for our application.
+The research was performed in this [issue](https://github.com/Arquisoft/wichat_en1c/issues/13).
+
+### Decision
+We decided on using **React**.
+
+### Consequences (Pros / Cons)
+
+- ✅ Industry-standard.
+- ✅ Part of the initial template.
+- ✅ Eases the frontend development considerably.
+- ✅ Several great documentation sources and guides.
+- ✅ Some members have experience with this technology.
+- ✅ Has reusable components.
+- ✅ JSX is pretty similar to HTML in which we are experienced.
+- ❌ Long list of dependencies.
+- ❌ Frequest updates.
+- ❌ Step learning-curve.
+- ❌ Requires learning JSX.
+
+## ADR-3. Backend tech
+- [ ] ❓ Proposed
+- [x] 🟢 Accepted
+- [ ] 🔴 Rejected
+- [ ] 🌱 Superseded by <ADR>
+- [ ] 📛 Deprecated <reason>
+
+### Context
+The application must have a backend to support the internal infraestructure and there are several products in the industry which could be used. We should evaluate each of them and find the most appropriate one for our application.
+The research was performed in this [issue](https://github.com/Arquisoft/wichat_en1c/issues/12).
+
+### Decision
+We decided on using **Node.js**.
+
+### Consequences
+
+- ✅ JavaScript, unified language.
+- ✅ Part of the initial template.
+- ✅ Industry standard.
+- ✅ Plenty of good documentation sources and guides.
+- ✅ Some members have experience with this technology. One of them with plenty
+- ✅ Could support TypeScript.
+- ❌ No type-checking.
+- ❌ Slow for CPU intensive tasks.
+- ❌ Difficult `async` for beginners. New to some.
+- ❌ Callback programming model. New to some.
+
+## ADR-4. Deployment tech
+- [ ] ❓ Proposed
+- [x] 🟢 Accepted
+- [ ] 🔴 Rejected
+- [ ] 🌱 Superseded by <ADR>
+- [ ] 📛 Deprecated <reason>
+
+### Context
+The application must have deplyment tool to allow continuous automated deployment. For this task there exist several products. We should evaluate each of them and find the most appropriate one for our application.
+The research was performed in this [issue](https://github.com/Arquisoft/wichat_en1c/issues/14).
+
+### Decision
+We decided on using **Docker**.
+
+### Consequences
+
+- ✅ Text-based configuration.
+- ✅ Industry standard.
+- ✅ Part of the initial template.
+- ✅ Plenty of good documentation sources and guides.
+- ✅ Great desktop app which aims to facilitate local deployments.
+- ✅ Some members have experience with this technology.
+- ✅ Makes microservices arquitecture easy.
+- ✅ Isolated containers.
+- ❌ No real support for Windows, works above WSL.
+- ❌ Slows down development.
+- ❌ Security concerns.
+- ❌ Less performant than a bare-metal deployment.
+
+## ADR-5. Arquitectural pattern
+- [ ] ❓ Proposed
+- [x] 🟢 Accepted
+- [ ] 🔴 Rejected
+- [ ] 🌱 Superseded by <ADR>
+- [ ] 📛 Deprecated <reason>
+
+### Context
+There are several arquitectural patterns we could use to build the system. We should research a few and decide on the main one we will use.
+The research was performed in this [issue](https://github.com/Arquisoft/wichat_en1c/issues/17).
+
+### Decision
+We decided on using **micro services**.
+
+### Consequences
+
+- ✅ Isolated reusable components.
+- ✅ Part of the initial template.
+- ✅ Reduces incompatibilities.
+- ✅ Every internal service can be easily exposed to the public through a gateway.
+- ✅ Allows easy modularity.
+- ✅ Prompts good design patterns.
+- ❌ Introduces communication overhead.
+- ❌ We are new to this arquitecture.
+
+
+## ADR-x. Template
+- [ ] ❓ Proposed
+- [ ] 🟢 Accepted
+- [ ] 🔴 Rejected
+- [ ] 🌱 Superseded by <ADR>
+- [ ] 📛 Deprecated <reason>
+
+### Context
+What is the issue that we're seeing that is motivating this decision or change?
+
+### Decision
+What is the change that we're proposing and/or doing?
+
+### Consequences
+
+- ✅ Pro.
+- ❌ Con.
