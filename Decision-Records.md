@@ -136,7 +136,7 @@ We decided on using **micro services**.
 - ❌ Introduces communication overhead.
 - ❌ We are new to this arquitecture.
 
-## ADR-6. Selecting WikiData API
+## ADR-6. Choosing Wikidata Query Method
 - [ ] ❓ Proposed
 - [x] 🟢 Accepted
 - [ ] 🔴 Rejected
