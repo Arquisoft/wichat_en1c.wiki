@@ -144,17 +144,19 @@ We decided on using **micro services**.
 - [ ] 📛 Deprecated <reason>
 
 ### Context
-TODO
+The application needs to retrieve structured knowledge from Wikidata to generate quiz questions. Wikidata provides multiple ways to access its data, including the Wikidata API. The research was performed in this [issue](https://github.com/Arquisoft/wichat_en1c/issues/6).
 
 ### Decision
-We decided on using the WikiData API that uses SPARQL.
+We decided to use SPARQL via the Wikidata Query Service as our primary method for fetching data.
 
 ### Consequences
 
 - ✅ Official API for WikiData.
 - ✅ Flexibility and strong querying system.
+- ✅ Supports complex relationships and filtering for better question generation.
 - ❌ Not as simple as SQL queries.
 - ❌ New language to learn.
+- ❌ Querying requires optimization to avoid performance issues with large datasets.
 
 ## ADR-x. Template
 - [ ] ❓ Proposed
