@@ -118,3 +118,42 @@ The following task was defined during the meeting:
 * [Documentation division](https://github.com/Arquisoft/wichat_en1c/issues/19#issue-2857642574)
 > [!IMPORTANT]
 > It has been scheduled to be done before next week. (Documentation v1)
+
+## 4th - 24/2/2025
+
+### Participants
+- [x] [Héctor Triguero del Río](mailto:UO288992@uniovi.es)
+- [x] [Fernando Cachon Alonso](mailto:UO295255@uniovi.es)
+- [x] [Daniel Fernández Cabrero](mailto:UO288499@uniovi.es)
+- [x] [Umut Dolangac](mailto:UO311846@uniovi.es)
+- [x] [Diego Martínez Chamorro](mailto:UO294054@uniovi.es)
+
+### Minutes writer
+[Daniel Fernández Cabrero](mailto:UO288499@uniovi.es)
+
+### Last week review
+We reviewed the work done for the following tasks and we obtained several conclusions.
+* [Write documentation](https://github.com/Arquisoft/wichat_en1c/issues/19): Here we also take into account the sub-issues. The documentation was evaluated by the professor, as a result we ended up writing some corrections to be done, but overall it was good.
+* [Research about WikiData](https://github.com/Arquisoft/wichat_en1c/issues/6): After further analysis of the API, we decide on using the endpoint: https://query.wikidata.org/sparql
+* [Research about PR strategies](https://github.com/Arquisoft/wichat_en1c/issues/4): We decided to follow the commit/brnching/PR startegy described in the issue using the extension https://www.conventionalcommits.org/en/v1.0.0/
+* [First deliverable self-reports](https://github.com/Arquisoft/wichat_en1c/issues/27): After discussion with the professor, we were asked to improve our self-reports, trying to be more concrete on what were our contributions. 
+
+We closed the following tasks:
+* [Write documentation](https://github.com/Arquisoft/wichat_en1c/issues/19) and its sub-issues
+* [Research about WikiData](https://github.com/Arquisoft/wichat_en1c/issues/6)
+* [Research about PR strategies](https://github.com/Arquisoft/wichat_en1c/issues/4)
+
+
+We decided to continue working in these tasks:
+* [First deliverable self-reports](https://github.com/Arquisoft/wichat_en1c/issues/27) reopened for applying the changes individually in each sub-issue.
+
+### Summary
+During this meeting, we agreed to distribute the work for the firts prototype. The idea is to work on individual feature branches that will be merged to a new prototype feature, from where it will be finally merged with master. Additionally, we wrote down all the possible fixes for our documentation that needs to be done.
+
+### New tasks
+The following tasks were defined during the meeting. Each task includes detailed information such as objectives and sub-tasks, these are accessible through the linked issues:
+> [!IMPORTANT]
+> The fixes to the self-report should be done before next week, the documentation and prototype can be done up to the second deliverable.
+
+* [Fix(docs): first deliverable review](https://github.com/Arquisoft/wichat_en1c/issues/41)
+* [First Prototype Development](https://github.com/Arquisoft/wichat_en1c/issues/42)
