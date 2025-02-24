@@ -136,6 +136,25 @@ We decided on using **micro services**.
 - ❌ Introduces communication overhead.
 - ❌ We are new to this arquitecture.
 
+## ADR-6. Selecting WikiData API
+- [ ] ❓ Proposed
+- [x] 🟢 Accepted
+- [ ] 🔴 Rejected
+- [ ] 🌱 Superseded by <ADR>
+- [ ] 📛 Deprecated <reason>
+
+### Context
+TODO
+
+### Decision
+We decided on using the WikiData API that uses SPARQL.
+
+### Consequences
+
+- ✅ Official API for WikiData.
+- ✅ Flexibility and strong querying system.
+- ❌ Not as simple as SQL queries.
+- ❌ New language to learn.
 
 ## ADR-x. Template
 - [ ] ❓ Proposed
