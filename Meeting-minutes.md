@@ -135,7 +135,7 @@ The following task was defined during the meeting:
 We reviewed the work done for the following tasks and we obtained several conclusions.
 * [Write documentation](https://github.com/Arquisoft/wichat_en1c/issues/19): Here we also take into account the sub-issues. The documentation was evaluated by the professor, as a result we ended up writing some corrections to be done, but overall it was good.
 * [Research about WikiData](https://github.com/Arquisoft/wichat_en1c/issues/6): After further analysis of the API, we decide on using the endpoint: https://query.wikidata.org/sparql
-* [Research about PR strategies](https://github.com/Arquisoft/wichat_en1c/issues/4): We decided to follow the commit/brnching/PR startegy described in the issue using the extension https://www.conventionalcommits.org/en/v1.0.0/
+* [Research about PR strategies](https://github.com/Arquisoft/wichat_en1c/issues/4): We decided to follow the commit/branching/PR startegy described in the issue using the extension https://www.conventionalcommits.org/en/v1.0.0/
 * [First deliverable self-reports](https://github.com/Arquisoft/wichat_en1c/issues/27): After discussion with the professor, we were asked to improve our self-reports, trying to be more concrete on what were our contributions. 
 
 We closed the following tasks:
@@ -148,7 +148,7 @@ We decided to continue working in these tasks:
 * [First deliverable self-reports](https://github.com/Arquisoft/wichat_en1c/issues/27) reopened for applying the changes individually in each sub-issue.
 
 ### Summary
-During this meeting, we agreed to distribute the work for the firts prototype. The idea is to work on individual feature branches that will be merged to a new prototype feature, from where it will be finally merged with master. Additionally, we wrote down all the possible fixes for our documentation that needs to be done.
+During this meeting, we agreed to distribute the work for the first prototype. The idea is to work on individual feature branches that will be merged to a new prototype branch, from where it will be finally merged with master. Additionally, we wrote down all the possible fixes for our documentation that needs to be done.
 
 ### New tasks
 The following tasks were defined during the meeting. Each task includes detailed information such as objectives and sub-tasks, these are accessible through the linked issues:
