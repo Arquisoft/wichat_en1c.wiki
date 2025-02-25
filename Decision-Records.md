@@ -186,6 +186,50 @@ We decided on using **Express.js**.
 - ❌ Minimal, few features out-the-box.
 - ❌ Powerful but complex middleware.
 
+## ADR-8. Commit/PR/Branching strategy and naming convention
+- [ ] ❓ Proposed
+- [x] 🟢 Accepted
+- [ ] 🔴 Rejected
+- [ ] 🌱 Superseded by <ADR>
+- [ ] 📛 Deprecated <reason>
+
+### Context
+Since we are multiple people working on the project having a uniform commit/pr/branch format will highly increase the readability of the git history.
+Also there exist several methodologies for creating branches.
+We should decide upon a common **commit/PR/branch format** convention and which **branching method** we will use.
+The research made for this decision is in this [issue](https://github.com/Arquisoft/wichat_en1c/issues/4).
+
+### Decision
+- Adopting **Conventional Commits** as the format of all the commits going forward.
+  - Commit/PR: `<category>(<subsystem>): <brief summary>`
+- Branching by **features**.
+  - Branches: `<category>/[subsystem]/<concise-name>`
+
+### Consequences
+
+#### Conventional Commits
+
+- ✅ Easy format.
+- ✅ Great integration with editors/IDEs.
+- ✅ Required format for some automated CD tools.
+- ✅ Ensures concise, formatted and informative commits.
+- ✅ Promotes shorter, more cohesive commits.
+- ❌ Having to learn it.
+- ❌ Thinking time before each commit.
+- ❌ Choosing categories.
+
+#### Feature branching
+
+- ✅ Lightweight.
+- ✅ Great for our use case.
+- ✅ Easy development of features in parallel.
+- ✅ Generally easy code reviews.
+- ✅ Cohesive changes within a branch.
+- ✅ Great middle point between release and task branching.
+- ❌ Problems for multiple people working on a big feature.
+- ❌ Creates a few branches.
+- ❌ Requires establishing branching format guidelines.
+
 ---
 
 ## ADR-x. Template
