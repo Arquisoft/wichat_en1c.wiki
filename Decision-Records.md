@@ -158,6 +158,36 @@ We decided to use SPARQL via the Wikidata Query Service as our primary method fo
 - ❌ New language to learn.
 - ❌ Querying requires optimization to avoid performance issues with large datasets.
 
+## ADR-7. Web server framework
+- [ ] ❓ Proposed
+- [x] 🟢 Accepted
+- [ ] 🔴 Rejected
+- [ ] 🌱 Superseded by <ADR>
+- [ ] 📛 Deprecated <reason>
+
+### Context
+Our backend technology is **Node.js** as per [ADR-3](#adr-3-backend-tech). We should now evaluate the **different web server frameworks** available for the backend to select the most appropriate one for out application.
+During the revision of the [research issue](https://github.com/Arquisoft/wichat_en1c/issues/12) in this [meeting](https://github.com/Arquisoft/wichat_en1c/wiki/Meeting-minutes#2nd---1022025), the framework to use was debated and decided upon.
+
+### Decision
+We decided on using **Express.js**.
+
+### Consequences
+
+- ✅ Industry standard.
+- ✅ Mature with an active community.
+- ✅ Easy to learn and develop.
+- ✅ Performant.
+- ✅ Powerful middleware.
+- ✅ Plenty of modules.
+- ✅ Highly flexible.
+- ❌ Some team members have never used tech.
+- ❌ Lacks structure and convention. Very flexible.
+- ❌ Minimal, few features out-the-box.
+- ❌ Powerful but complex middleware.
+
+---
+
 ## ADR-x. Template
 - [ ] ❓ Proposed
 - [ ] 🟢 Accepted
