@@ -196,14 +196,16 @@ We decided on using **Express.js**.
 ### Context
 Since we are multiple people working on the project having a uniform commit/pr/branch format will highly increase the readability of the git history.
 Also there exist several methodologies for creating branches.
+
 We should decide upon a common **commit/PR/branch format** convention and which **branching method** we will use.
+
 The research made for this decision is in this [issue](https://github.com/Arquisoft/wichat_en1c/issues/4).
 
 ### Decision
-- Adopting **Conventional Commits** as the format of all the commits going forward.
-  - Commit/PR: `<category>(<subsystem>): <brief summary>`
-- Branching by **features**.
-  - Branches: `<category>/[subsystem]/<concise-name>`
+- Adopting **Conventional Commits** as the format of all the commits/PRs going forward.  
+  `<category>(<subsystem>): <brief summary>`
+- Branching by **features**.  
+  `<category>/[subsystem]/<concise-name>`
 
 ### Consequences
 
