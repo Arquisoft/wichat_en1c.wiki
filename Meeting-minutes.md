@@ -157,3 +157,31 @@ The following tasks were defined during the meeting. Each task includes detailed
 
 * [Fix(docs): first deliverable review](https://github.com/Arquisoft/wichat_en1c/issues/41)
 * [First Prototype Development](https://github.com/Arquisoft/wichat_en1c/issues/42)
+
+## 5th - 3/3/2025
+
+### Participants
+- [x] [Héctor Triguero del Río](mailto:UO288992@uniovi.es)
+- [x] [Fernando Cachon Alonso](mailto:UO295255@uniovi.es)
+- [x] [Daniel Fernández Cabrero](mailto:UO288499@uniovi.es)
+- [ ] [Umut Dolangac](mailto:UO311846@uniovi.es)
+- [x] [Diego Martínez Chamorro](mailto:UO294054@uniovi.es)
+
+### Minutes writer
+[Diego Martínez Chamorro](mailto:UO294054@uniovi.es)
+
+### Last week review
+We reviewed the work done for the following tasks:
+* **[Documentation review fixes](https://github.com/Arquisoft/wichat_en1c/issues/41)**
+	
+	We are still missing some fixes but the team mostly completed the fixes to the documentation successfully.
+
+### Summary
+During this meeting, we reviewed the fixes for the documentation, further detailed the work distribution and clarified some implementation aspects and design decisions.
+
+### New tasks
+The following tasks were defined during the meeting. Each task includes detailed information such as objectives and sub-tasks, these are accessible through the linked issues:
+> [!IMPORTANT]
+> The implementation for the first prototype should be started for next week.
+
+* Subissues inside [First Prototype Development](https://github.com/Arquisoft/wichat_en1c/issues/42)
