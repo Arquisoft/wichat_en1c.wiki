@@ -199,7 +199,11 @@ The following tasks were defined during the meeting. Each task includes detailed
 [Héctor Triguero del Río](mailto:UO288992@uniovi.es)
 
 ### Last week review
-
+Finished docs review
+Check work done in services
+made new prototype branch (do pull req.!!!)
+tests
 ### Summary
 
-### New tasks
+updating decisions records: mongoose and proxy packages
+Important: Finish prototype for next week
