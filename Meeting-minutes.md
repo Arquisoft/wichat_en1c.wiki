@@ -199,11 +199,15 @@ The following tasks were defined during the meeting. Each task includes detailed
 [Héctor Triguero del Río](mailto:UO288992@uniovi.es)
 
 ### Last week review
-Finished docs review
-Check work done in services
-made new prototype branch (do pull req.!!!)
-tests
-### Summary
+We reviewed the current work done of each task assigned to each member for the first prototype.
+We also solved any doubt regarding this work. 
 
-updating decisions records: mongoose and proxy packages
-Important: Finish prototype for next week
+### Summary
+During this meeting, we reviewed the work done by each member and finished the documentation review.
+Also, we decided to make the new prototype branch that will be merged to master when the prototype is finished.
+
+### New tasks
+Also, we decided to [update decision records](https://github.com/Arquisoft/wichat_en1c/issues/54) with technologies as Mongoose and Proxy packages.
+
+> [!IMPORTANT]
+> The implementation for the first prototype should be finished for next week.
