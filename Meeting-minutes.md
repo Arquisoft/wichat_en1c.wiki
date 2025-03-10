@@ -203,11 +203,13 @@ We reviewed the current work done of each task assigned to each member for the f
 We also solved any doubt regarding this work. 
 
 ### Summary
-During this meeting, we reviewed the work done by each member and finished the documentation review.
+During this meeting, we reviewed the work done by each member.
 Also, we decided to make the new prototype branch that will be merged to master when the prototype is finished.
+We closed the following task:
+- [Documentation review](https://github.com/Arquisoft/wichat_en1c/issues/41)
 
 ### New tasks
-Also, we decided to [update decision records](https://github.com/Arquisoft/wichat_en1c/issues/54) with technologies as Mongoose and Proxy packages.
+- [Update decision records](https://github.com/Arquisoft/wichat_en1c/issues/54) with technologies as Mongoose and Proxy packages.
 
 > [!IMPORTANT]
 > The implementation for the first prototype should be finished for next week.
