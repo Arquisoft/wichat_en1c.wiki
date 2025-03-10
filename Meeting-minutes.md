@@ -185,3 +185,21 @@ The following tasks were defined during the meeting. Each task includes detailed
 > The implementation for the first prototype should be started for next week.
 
 * Subissues inside [First Prototype Development](https://github.com/Arquisoft/wichat_en1c/issues/42)
+
+## 6th - 10/3/2025
+
+### Participants
+- [x] [Héctor Triguero del Río](mailto:UO288992@uniovi.es)
+- [x] [Fernando Cachon Alonso](mailto:UO295255@uniovi.es)
+- [x] [Daniel Fernández Cabrero](mailto:UO288499@uniovi.es)
+- [x] [Umut Dolangac](mailto:UO311846@uniovi.es)
+- [x] [Diego Martínez Chamorro](mailto:UO294054@uniovi.es)
+
+### Minutes writer
+[Héctor Triguero del Río](mailto:UO288992@uniovi.es)
+
+### Last week review
+
+### Summary
+
+### New tasks
