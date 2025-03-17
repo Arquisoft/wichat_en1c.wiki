@@ -218,10 +218,10 @@ We closed the following task:
 
 ### Participants
 - [x] [Héctor Triguero del Río](mailto:UO288992@uniovi.es)
-- [x] [Fernando Cachon Alonso](mailto:UO295255@uniovi.es)
 - [x] [Daniel Fernández Cabrero](mailto:UO288499@uniovi.es)
+- [X] [Diego Martínez Chamorro](mailto:UO294054@uniovi.es)
 - [] [Umut Dolangac](mailto:UO311846@uniovi.es)
-- [] [Diego Martínez Chamorro](mailto:UO294054@uniovi.es) **Left the course**
+- [] [Fernando Cachon Alonso](mailto:UO295255@uniovi.es) ->  **Left the course**
 
 ### Minutes writer
 [Daniel Fernández Cabrero](mailto:UO288499@uniovi.es)
