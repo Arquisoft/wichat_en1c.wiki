@@ -123,7 +123,7 @@ There are several arquitectural patterns we could use to build the system. We sh
 The research was performed in this [issue](https://github.com/Arquisoft/wichat_en1c/issues/17).
 
 ### Decision
-We decided on using **micro services**.
+We decided on using **non-pure microservices**.
 
 ### Consequences
 
@@ -133,6 +133,7 @@ We decided on using **micro services**.
 - ✅ Every internal service can be easily exposed to the public through a gateway.
 - ✅ Allows easy modularity.
 - ✅ Prompts good design patterns.
+- ✅ "Non-pure" gives us lots of flexibility.
 - ❌ Introduces communication overhead.
 - ❌ We are new to this arquitecture.
 
@@ -147,7 +148,7 @@ We decided on using **micro services**.
 The application needs to retrieve structured knowledge from Wikidata to generate quiz questions. Wikidata provides multiple ways to access its data, including the Wikidata API. The research was performed in this [issue](https://github.com/Arquisoft/wichat_en1c/issues/6).
 
 ### Decision
-We decided to use SPARQL via the Wikidata Query Service as our primary method for fetching data.
+We decided to use **SPARQL** via the Wikidata Query Service as our primary method for fetching data.
 
 ### Consequences
 
@@ -231,6 +232,94 @@ The research made for this decision is in this [issue](https://github.com/Arquis
 - ❌ Problems for multiple people working on a big feature.
 - ❌ Creates a few branches.
 - ❌ Requires establishing branching format guidelines.
+
+## ADR-9. Database connection technology
+- [ ] ❓ Proposed
+- [x] 🟢 Accepted
+- [ ] 🔴 Rejected
+- [ ] 🌱 Superseded by <ADR>
+- [ ] 📛 Deprecated <reason>
+
+### Context
+Since some of the services need to interact with the database ([ADR-1](#adr-1-dbms-tech)), we need to use a driver for Node.js ([ADR-3](#adr-3-backend-tech)) which will help us do that.
+There are several alternatives: 
+- MongoDB's official driver
+- Mongoose
+- Prisma
+
+### Decision
+We decided to use **Mongoose**.
+
+### Consequences
+
+- ✅ Relatively simple *(low learning curve)*.
+- ✅ Allows defining "in-code" schemas. Which helps with IDE typings.
+- ✅ Powerful: middleware, virtual, methods.
+- ✅ Flexible. More than Prisma.
+- ✅ Great support. Supports MongoDB in single instance, Prisma did not.
+- ✅ Less complex schema system than Prisma.
+- ❌ Documentation a bit confusing and dense.
+- ❌ Schemas are a bit cumbersome.
+- ❌ Prisma has better typings.
+
+## ADR-10. Proxy technology
+- [ ] ❓ Proposed
+- [x] 🟢 Accepted
+- [ ] 🔴 Rejected
+- [ ] 🌱 Superseded by <ADR>
+- [ ] 📛 Deprecated <reason>
+
+### Context
+The gateway needs to forward requests from the Internet to the other microservices and the responses from the microservices to the clients.
+We have several options:
+- Implement our own.
+- Use `http-proxy`.
+- Use `http-proxy-middleware`.
+
+### Decision
+We decided to use **`http-proxy-middleware`**.
+
+### Consequences
+
+- ✅ Mature.
+- ✅ Easy.
+- ✅ Provides standarized proxy responses.
+- ✅ Simple/Concise configuration.
+- ✅ Provides an EventEmitter.
+- ✅ Secure out-of-the-box.
+- ✅ It's just middleware, great compatibility with Express and other middlewares.
+- ✅ Very configurable.
+- ❌ We don't have the whole control.
+- ❌ It's a wrapper for another package, double dependency.
+- ❌ Uses HttpServer instead of Express under-the-hood.
+
+## ADR-11. Web-client technology
+- [ ] ❓ Proposed
+- [x] 🟢 Accepted
+- [ ] 🔴 Rejected
+- [ ] 🌱 Superseded by <ADR>
+- [ ] 📛 Deprecated <reason>
+
+### Context
+We need a HTTP client for Node.js ([ADR-3](#adr-3-backend-tech)) to make HTTP requests.
+There are several options:
+- Native `fetch`.
+- `axios`.
+- `superagent`.
+
+### Decision
+We chose `axios` as our HTTP client.
+
+### Consequences
+
+- ✅ Mature.
+- ✅ Easy.
+- ✅ Throws errors when requests fail.
+- ✅ Part of the initial skeleton.
+- ✅ Very configurable.
+- ✅ More features than others.
+- ❌ External library.
+- ❌ A bit heavy in size.
 
 ---
 
