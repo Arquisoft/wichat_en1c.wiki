@@ -247,3 +247,22 @@ The new tasks were created to treck the work for the next version of the prototy
 - [Add the UI for the new functionalities](https://github.com/Arquisoft/wichat_en1c/issues/81)
 
 
+## 8th - 24/3/2025
+
+### Participants
+- [x] [Héctor Triguero del Río](mailto:UO288992@uniovi.es)
+- [x] [Daniel Fernández Cabrero](mailto:UO288499@uniovi.es)
+- [X] [Diego Martínez Chamorro](mailto:UO294054@uniovi.es)
+- [] [Umut Dolangac](mailto:UO311846@uniovi.es)
+
+### Minutes writer
+[Diego Martínez Chamorro](mailto:UO294054@uniovi.es)
+
+### Summary
+During this meeting, we planned, assigned and coordinated the work to be done for the next prototype. We set out our goals for the next prototype and we created tasks related with BBD (E2E testing) and API documentation (OpenAPI) which were today's topics. We also reviewed the work we performed during last week and closed the following task:
+- [docs: 📃 update decision records with several technologies](https://github.com/Arquisoft/wichat_en1c/issues/54)
+
+### New tasks
+The new tasks were created:
+- [Create E2E tests](https://github.com/Arquisoft/wichat_en1c/issues/87)
+- [Document APIs](https://github.com/Arquisoft/wichat_en1c/issues/88)
