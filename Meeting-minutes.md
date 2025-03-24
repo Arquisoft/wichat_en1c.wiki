@@ -220,8 +220,8 @@ We closed the following task:
 - [x] [Héctor Triguero del Río](mailto:UO288992@uniovi.es)
 - [x] [Daniel Fernández Cabrero](mailto:UO288499@uniovi.es)
 - [X] [Diego Martínez Chamorro](mailto:UO294054@uniovi.es)
-- [] [Umut Dolangac](mailto:UO311846@uniovi.es)
-- [] [Fernando Cachon Alonso](mailto:UO295255@uniovi.es) ->  **Left the course**
+- [ ] [Umut Dolangac](mailto:UO311846@uniovi.es)
+- [ ] [Fernando Cachon Alonso](mailto:UO295255@uniovi.es) ->  **Left the course**
 
 ### Minutes writer
 [Daniel Fernández Cabrero](mailto:UO288499@uniovi.es)
@@ -253,7 +253,7 @@ The new tasks were created to treck the work for the next version of the prototy
 - [x] [Héctor Triguero del Río](mailto:UO288992@uniovi.es)
 - [x] [Daniel Fernández Cabrero](mailto:UO288499@uniovi.es)
 - [X] [Diego Martínez Chamorro](mailto:UO294054@uniovi.es)
-- [] [Umut Dolangac](mailto:UO311846@uniovi.es)
+- [ ] [Umut Dolangac](mailto:UO311846@uniovi.es)
 
 ### Minutes writer
 [Diego Martínez Chamorro](mailto:UO294054@uniovi.es)
