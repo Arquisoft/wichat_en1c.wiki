@@ -266,3 +266,19 @@ During this meeting, we planned, assigned and coordinated the work to be done fo
 The new tasks were created:
 - [Create E2E tests](https://github.com/Arquisoft/wichat_en1c/issues/87)
 - [Document APIs](https://github.com/Arquisoft/wichat_en1c/issues/88)
+
+## 9th - 31/3/2025
+
+### Participants
+- [x] [Héctor Triguero del Río](mailto:UO288992@uniovi.es)
+- [x] [Daniel Fernández Cabrero](mailto:UO288499@uniovi.es)
+- [X] [Diego Martínez Chamorro](mailto:UO294054@uniovi.es)
+- [ ] [Umut Dolangac](mailto:UO311846@uniovi.es)
+
+### Minutes writer
+[Héctor Triguero del Río](mailto:UO288992@uniovi.es)
+
+### Summary
+During this meeting,
+
+### New tasks
