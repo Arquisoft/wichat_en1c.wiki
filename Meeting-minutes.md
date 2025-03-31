@@ -273,16 +273,21 @@ The new tasks were created:
 - [x] [Héctor Triguero del Río](mailto:UO288992@uniovi.es)
 - [x] [Daniel Fernández Cabrero](mailto:UO288499@uniovi.es)
 - [X] [Diego Martínez Chamorro](mailto:UO294054@uniovi.es)
-- [ ] [Umut Dolangac](mailto:UO311846@uniovi.es)
+- [x] [Umut Dolangac](mailto:UO311846@uniovi.es)
 
 ### Minutes writer
 [Héctor Triguero del Río](mailto:UO288992@uniovi.es)
 
 ### Summary
-discussed documentation additions
-webapp testing
-e2e testing
-independent unit tests between services
-src package in services for putting in dockerfile for sonarqube
+During this meeting, we discussed the necessary additions to the documentation, considerations about testing the Web Application and E2E testing.
+Also, it was emphasized the need of doing unit tests independent between services and the creation of a src package in each service for the source code to put it in the Dockerfile in order to avoid issues with SonarQube.
+We reviewed also the work done in the previous week. 
 
 ### New tasks
+The new tasks were created:
+- [📖 Update README](https://github.com/Arquisoft/wichat_en1c/issues/100)
+- [📝 Change diagrams with new game behaviour](https://github.com/Arquisoft/wichat_en1c/issues/98)
+- [✏ Improve Game Service Tests](https://github.com/Arquisoft/wichat_en1c/issues/96)
+
+> [!IMPORTANT]
+> The implementation for Application v1.0, Documentation v1.0 and Deployment should be finished for next week.
