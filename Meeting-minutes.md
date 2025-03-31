@@ -279,6 +279,10 @@ The new tasks were created:
 [Héctor Triguero del Río](mailto:UO288992@uniovi.es)
 
 ### Summary
-During this meeting,
+discussed documentation additions
+webapp testing
+e2e testing
+independent unit tests between services
+src package in services for putting in dockerfile for sonarqube
 
 ### New tasks
