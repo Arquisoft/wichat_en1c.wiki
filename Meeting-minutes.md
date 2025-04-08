@@ -321,6 +321,3 @@ The new tasks were created:
 - [Improve auth messages](https://github.com/Arquisoft/wichat_en1c/issues/117)
 - [Improve statistics page](https://github.com/Arquisoft/wichat_en1c/issues/118)
 
-
-> [!IMPORTANT]
-> The implementation for Application v1.0, Documentation v1.0 and Deployment should be finished for next week.
