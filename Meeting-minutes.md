@@ -291,3 +291,36 @@ The new tasks were created:
 
 > [!IMPORTANT]
 > The implementation for Application v1.0, Documentation v1.0 and Deployment should be finished for next week.
+
+
+## 10th - 07/4/2025
+
+### Participants
+- [x] [Héctor Triguero del Río](mailto:UO288992@uniovi.es)
+- [x] [Daniel Fernández Cabrero](mailto:UO288499@uniovi.es)
+- [X] [Diego Martínez Chamorro](mailto:UO294054@uniovi.es)
+- [x] [Umut Dolangac](mailto:UO311846@uniovi.es)
+
+### Minutes writer
+[Umut Dolangac](mailto:UO311846@uniovi.es)
+
+### Summary
+During this meeting, we discussed the necessary improvments on all services, considerations about refactoring llm service annd implementing HTTPs.
+Also, adding spanish language support on questions, improving statics,auth mesages and prompt are decided.
+We presented our 2nd delivery and reviewed the work done in the previous week.
+
+### New tasks
+The new tasks were created:
+- [Improve prompt](https://github.com/Arquisoft/wichat_en1c/issues/110)
+- [Remove port from game config endpoint](https://github.com/Arquisoft/wichat_en1c/issues/111)
+- [Research about logger technologies to improve observability](https://github.com/Arquisoft/wichat_en1c/issues/112)
+- [Internationalize questions](https://github.com/Arquisoft/wichat_en1c/issues/113)
+- [Implement HTTPs and have a default port](https://github.com/Arquisoft/wichat_en1c/issues/114)
+- [Final polishes](https://github.com/Arquisoft/wichat_en1c/issues/115)
+- [Refactor LLM Service](https://github.com/Arquisoft/wichat_en1c/issues/116)
+- [Improve auth messages](https://github.com/Arquisoft/wichat_en1c/issues/117)
+- [Improve statistics page](https://github.com/Arquisoft/wichat_en1c/issues/118)
+
+
+> [!IMPORTANT]
+> The implementation for Application v1.0, Documentation v1.0 and Deployment should be finished for next week.
