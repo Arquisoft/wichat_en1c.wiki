@@ -333,16 +333,15 @@ The new tasks were created:
 
 ### Summary
 During this meeting, we discussed about the final additions to our application prior to the presentation. First we checked the new UI with the improved statistics view and the new game selection screen with the customization page for games. We decided to finally implement a game mode against the AI and we also fixed a problem regarding the calculation of a statistic during the meeting. Finally we planned on doing the final tests like the load testing and the monitoring for the last week. 
+
 We closed the following tasks:
-- [First prototype development](https://github.com/Arquisoft/wichat_en1c/issues/42) and its sub-issues:
+- [Fix statistics avg time per question error](https://github.com/Arquisoft/wichat_en1c/issues/124)
 
 ### New tasks
-The new tasks were created to finish with the final first version of the application:
-- [Improve performance of question service](https://github.com/Arquisoft/wichat_en1c/issues/75)
-- [Implement of stats service](https://github.com/Arquisoft/wichat_en1c/issues/76)
-- [Implement hint system](https://github.com/Arquisoft/wichat_en1c/issues/77)
-- [Fixes to the retrieve of data from wikidata](https://github.com/Arquisoft/wichat_en1c/issues/78)
-- [Change the structure for questions and hints](https://github.com/Arquisoft/wichat_en1c/issues/80)
-- [Add the UI for the new functionalities](https://github.com/Arquisoft/wichat_en1c/issues/81)
+The new tasks were created to finish with the final first version of the application and add the discussed things:
+- [Implement AI vs Player game mode](https://github.com/Arquisoft/wichat_en1c/issues/126)
+- [Add monitoring to the application](https://github.com/Arquisoft/wichat_en1c/issues/125)
+
+
 
 
