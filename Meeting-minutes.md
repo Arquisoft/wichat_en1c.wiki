@@ -246,7 +246,6 @@ The new tasks were created to treck the work for the next version of the prototy
 - [Change the structure for questions and hints](https://github.com/Arquisoft/wichat_en1c/issues/80)
 - [Add the UI for the new functionalities](https://github.com/Arquisoft/wichat_en1c/issues/81)
 
-
 ## 8th - 24/3/2025
 
 ### Participants
@@ -320,4 +319,30 @@ The new tasks were created:
 - [Refactor LLM Service](https://github.com/Arquisoft/wichat_en1c/issues/116)
 - [Improve auth messages](https://github.com/Arquisoft/wichat_en1c/issues/117)
 - [Improve statistics page](https://github.com/Arquisoft/wichat_en1c/issues/118)
+
+## 10th - 21/4/2025
+
+### Participants
+- [x] [Héctor Triguero del Río](mailto:UO288992@uniovi.es)
+- [x] [Daniel Fernández Cabrero](mailto:UO288499@uniovi.es)
+- [x] [Diego Martínez Chamorro](mailto:UO294054@uniovi.es)
+- [x] [Umut Dolangac](mailto:UO311846@uniovi.es)
+
+### Minutes writer
+[Daniel Fernández Cabrero](mailto:UO288499@uniovi.es)
+
+### Summary
+During this meeting, we discussed about the final additions to our application prior to the presentation. First we checked the new UI with the improved statistics view and the new game selection screen with the customization page for games. We decided to finally implement a game mode against the AI and we also fixed a problem regarding the calculation of a statistic during the meeting. Finally we planned on doing the final tests like the load testing and the monitoring for the last week. 
+We closed the following tasks:
+- [First prototype development](https://github.com/Arquisoft/wichat_en1c/issues/42) and its sub-issues:
+
+### New tasks
+The new tasks were created to finish with the final first version of the application:
+- [Improve performance of question service](https://github.com/Arquisoft/wichat_en1c/issues/75)
+- [Implement of stats service](https://github.com/Arquisoft/wichat_en1c/issues/76)
+- [Implement hint system](https://github.com/Arquisoft/wichat_en1c/issues/77)
+- [Fixes to the retrieve of data from wikidata](https://github.com/Arquisoft/wichat_en1c/issues/78)
+- [Change the structure for questions and hints](https://github.com/Arquisoft/wichat_en1c/issues/80)
+- [Add the UI for the new functionalities](https://github.com/Arquisoft/wichat_en1c/issues/81)
+
 
