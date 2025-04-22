@@ -320,7 +320,7 @@ The new tasks were created:
 - [Improve auth messages](https://github.com/Arquisoft/wichat_en1c/issues/117)
 - [Improve statistics page](https://github.com/Arquisoft/wichat_en1c/issues/118)
 
-## 10th - 21/4/2025
+## 11th - 21/4/2025
 
 ### Participants
 - [x] [Héctor Triguero del Río](mailto:UO288992@uniovi.es)
