@@ -336,6 +336,8 @@ During this meeting, we discussed about the final additions to our application p
 
 We closed the following tasks:
 - [Fix statistics avg time per question error](https://github.com/Arquisoft/wichat_en1c/issues/124)
+- [Improve auth messages](https://github.com/Arquisoft/wichat_en1c/issues/117)
+- [Improve statistics page](https://github.com/Arquisoft/wichat_en1c/issues/118) (not closed just in case we do any additional change)
 
 ### New tasks
 The new tasks were created to finish with the final first version of the application and add the discussed things:
