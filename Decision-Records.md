@@ -321,6 +321,37 @@ We chose `axios` as our HTTP client.
 - ❌ External library.
 - ❌ A bit heavy in size.
 
+## ADR-12. Logger tech
+- [ ] ❓ Proposed
+- [x] 🟢 Accepted
+- [ ] 🔴 Rejected
+- [ ] 🌱 Superseded by <ADR>
+- [ ] 📛 Deprecated <reason>
+
+### Context
+We need a logger for extended observability( error tracking and debugging, performance monitoring etc.) for our application.
+There are several options:
+- `winston`.
+- `morgan`.
+- `Pino`.
+
+The research was performed in this [issue](https://github.com/Arquisoft/wichat_en1c/issues/112).
+
+### Decision
+We decided on using **Pino**.
+
+### Consequences
+
+- ✅ Supports Express
+- ✅ Lightweight
+- ✅ Minimal CPU and memory usage
+- ✅ Child log support
+- ✅ One of the fastest loggers
+- ✅ observability
+- ❌ External tools
+- ❌ We have limited Customization for log levels
+- ❌ relies on separate modules
+
 ---
 
 ## ADR-x. Template
