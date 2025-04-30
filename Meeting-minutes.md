@@ -344,6 +344,24 @@ The new tasks were created to finish with the final first version of the applica
 - [Implement AI vs Player game mode](https://github.com/Arquisoft/wichat_en1c/issues/126)
 - [Add monitoring to the application](https://github.com/Arquisoft/wichat_en1c/issues/125)
 
+## 12th - 28/4/2025
+
+### Participants
+- [x] [Héctor Triguero del Río](mailto:UO288992@uniovi.es)
+- [x] [Daniel Fernández Cabrero](mailto:UO288499@uniovi.es)
+- [x] [Diego Martínez Chamorro](mailto:UO294054@uniovi.es)
+- [x] [Umut Dolangac](mailto:UO311846@uniovi.es)
+
+### Minutes writer
+[Umut Dolangac](mailto:UO311846@uniovi.es)
+### Summary
+During this meeting, we discussed about the final additions to our application prior to the presentation. We have talked about implementing Pino logger, issues on game service test and SonarCloud Quality Gates.
+
+### New tasks
+The new task were created to keeping updated documantation and and OpenAPI
+- [update documentation and OpenAPI](https://github.com/Arquisoft/wichat_en1c/issues/131)
+
+
 
 
 
