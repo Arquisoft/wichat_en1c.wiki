@@ -357,6 +357,10 @@ The new tasks were created to finish with the final first version of the applica
 ### Summary
 During this meeting, we discussed about the final additions to our application prior to the presentation. We have talked about implementing Pino logger, issues on game service test and SonarCloud Quality Gates.
 
+We closed the following tasks:
+- [info: 📋 research about logger technologies to improve observability ](https://github.com/Arquisoft/wichat_en1c/issues/112)
+- [fix(game): 🐛 Unanswered question saving](https://github.com/Arquisoft/wichat_en1c/issues/108) 
+
 ### New tasks
 The new task were created to keeping updated documantation and and OpenAPI
 - [update documentation and OpenAPI](https://github.com/Arquisoft/wichat_en1c/issues/131)
